@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "DSC LOGIKA UI 2026: Credit Default Prediction (Preliminary Round Solution, Top 25% Private Leaderboard)"
+type: software
+authors:
+  - family-names: "Pamenan"
+    given-names: "Havid Jibril"
+    orcid: "https://orcid.org/0009-0004-3033-8368"
+  - family-names: "Khalifiyah"
+    given-names: "Lu'lu'atul"
+repository-code: "https://github.com/havidjibril-dev/dsc-logika-ui-2026-credit-default-prediction"
+license: MIT
+version: "1.0"
+date-released: "2026-12-14"
+keywords:
+  - "DSC LOGIKA UI 2026"
+  - "Data Science Competition LOGIKA UI 2026"
+  - "LOGIKA UI"
+  - "Kaggle"
+  - "credit scoring"
+  - "probability of default"
+  - "Kolmogorov-Smirnov"
+  - "LightGBM"
+  - "XGBoost"
+  - "CatBoost"
+abstract: "Preliminary round solution of team AKUN FOKUS SKRIPSI (DSC0165) for the Data Science Competition LOGIKA UI 2026 on Kaggle, finishing in the Top 25% of the private leaderboard. The pipeline predicts 90+ DPD default within 12 months for Indonesian consumer loans from multi-table data, using hand-crafted time-windowed and actuarial features and a rank blend of LightGBM, XGBoost, CatBoost, logistic regression and PLTR."
